@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Rahul Kumar Sharma — Aspiring Data Scientist & B.Tech CSE student at Jaypee University. Explore my skills, projects, certificates, and achievements." />
+  <meta name="keywords" content="Rahul Kumar Sharma, Data Scientist, Portfolio, CSE, Jaypee University, Python, Machine Learning" />
+  <meta name="author" content="Rahul Kumar Sharma" />
+  <title>Rahul Kumar Sharma | Data Scientist Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== CURSOR GLOW ===== -->
+  <div id="cursor-glow"></div>
+
+  <!-- ===== PARTICLES BACKGROUND ===== -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>RKS<span class="logo-bracket">/&gt;</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certificates" class="nav-link">Certificates</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="mailto:rahul.sharma15855@gmail.com" class="nav-cta" id="hire-btn">Hire Me</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="hero">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for Opportunities
+      </div>
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">
+        <span class="name-line">RAHUL KUMAR</span>
+        <span class="name-line gradient-text">SHARMA</span>
+      </h1>
+      <div class="hero-title-wrap">
+        <span class="hero-title-prefix">&gt;_</span>
+        <span class="typed-text" id="typed-text"></span>
+        <span class="cursor-blink">|</span>
+      </div>
+      <p class="hero-bio">
+        Aspiring <strong>Data Scientist</strong> &amp; B.Tech CSE student passionate about
+        turning data into decisions, building intelligent systems, and solving real-world
+        problems with code.
+      </p>
+      <div class="hero-meta">
+        <a href="mailto:rahul.sharma15855@gmail.com" class="meta-item" id="email-link">
+          <span class="meta-icon">✉</span>
+          rahul.sharma15855@gmail.com
+        </a>
+        <a href="#" class="meta-item" id="phone-link">
+          <span class="meta-icon">📞</span>
+          +91 76680XXXXX
+        </a>
+        <span class="meta-item" id="location-info">
+          <span class="meta-icon">📍</span>
+          Greater Noida, UP, India
+        </span>
+      </div>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary" id="view-projects-btn">View Projects</a>
+        <a href="#contact" class="btn btn-outline" id="contact-btn">Get In Touch</a>
+      </div>
+      <div class="hero-scroll-hint">
+        <span>Scroll to explore</span>
+        <div class="scroll-arrow"></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="avatar-ring">
+        <div class="avatar-circle">
+          <img src="profile.jpg" alt="Rahul Kumar Sharma" class="avatar-img" />
+          <div class="avatar-glow"></div>
+        </div>
+        <svg class="orbit-ring" viewBox="0 0 300 300">
+          <circle cx="150" cy="150" r="140" fill="none" stroke="url(#orbitGrad)" stroke-width="1.5" stroke-dasharray="6 8"/>
+          <defs>
+            <linearGradient id="orbitGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#7c3aed"/>
+              <stop offset="100%" stop-color="#06b6d4"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <div class="orbit-dot" id="orbit-dot-1">
+          <span class="orbit-icon">🐍</span>
+        </div>
+        <div class="orbit-dot" id="orbit-dot-2">
+          <span class="orbit-icon">🤖</span>
+        </div>
+        <div class="orbit-dot" id="orbit-dot-3">
+          <span class="orbit-icon">📊</span>
+        </div>
+      </div>
+      <div class="floating-stats">
+        <div class="stat-card" id="stat-cgpa">
+          <span class="stat-number">7.2</span>
+          <span class="stat-label">CGPA</span>
+        </div>
+        <div class="stat-card" id="stat-projects">
+          <span class="stat-number">3+</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat-card" id="stat-certs">
+          <span class="stat-number">5+</span>
+          <span class="stat-label">Certificates</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Who I Am</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="about-lead">
+            I'm <strong>Rahul Kumar Sharma</strong>, a passionate and curious
+            <strong>Data Science enthusiast</strong> pursuing my B.Tech in Computer Science
+            Engineering at <strong>Jaypee University Anoopshahr</strong> (2024–2028).
+          </p>
+          <p class="about-body">
+            I thrive at the intersection of <span class="highlight">data</span>,
+            <span class="highlight">technology</span>, and
+            <span class="highlight">problem-solving</span>. From writing clean Python
+            scripts to exploring machine learning algorithms, I constantly push myself
+            to learn and build. I believe in learning by doing — every project teaches
+            me something new.
+          </p>
+          <p class="about-body">
+            Beyond academics, I enjoy contributing to communities, sharing knowledge, and
+            staying up-to-date with cutting-edge AI tools that shape the future. I'm eager
+            to collaborate, internship, and grow within innovative teams.
+          </p>
+          <div class="about-education">
+            <div class="edu-card">
+              <div class="edu-icon">🎓</div>
+              <div class="edu-details">
+                <h4>B.Tech — Computer Science Engineering</h4>
+                <p>Jaypee University Anoopshahr &nbsp;|&nbsp; 2024–2028</p>
+                <span class="edu-badge">CGPA: 7.2</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-info-cards">
+          <div class="info-card" id="info-location">
+            <div class="info-icon">📍</div>
+            <div>
+              <h5>Location</h5>
+              <p>Greater Noida, Uttar Pradesh, India</p>
+            </div>
+          </div>
+          <div class="info-card" id="info-email">
+            <div class="info-icon">✉️</div>
+            <div>
+              <h5>Email</h5>
+              <p>rahul.sharma15855@gmail.com</p>
+            </div>
+          </div>
+          <div class="info-card" id="info-phone">
+            <div class="info-icon">📞</div>
+            <div>
+              <h5>Phone</h5>
+              <p>+91 76680XXXXX</p>
+            </div>
+          </div>
+          <div class="info-card" id="info-availability">
+            <div class="info-icon">💼</div>
+            <div>
+              <h5>Availability</h5>
+              <p>Open to Internships &amp; Freelance</p>
+            </div>
+          </div>
+          <div class="info-card" id="info-languages">
+            <div class="info-icon">🌐</div>
+            <div>
+              <h5>Languages</h5>
+              <p>English &nbsp;|&nbsp; Hindi</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-category" id="skill-prog">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">⚡</span>
+            <h3>Programming Languages</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="intermediate">C</span>
+            <span class="skill-tag" data-level="intermediate">C++</span>
+            <span class="skill-tag" data-level="advanced">Python</span>
+          </div>
+        </div>
+
+        <div class="skill-category" id="skill-frontend">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🎨</span>
+            <h3>Front-End</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="advanced">HTML</span>
+            <span class="skill-tag" data-level="intermediate">CSS</span>
+            <span class="skill-tag" data-level="intermediate">JavaScript</span>
+          </div>
+        </div>
+
+        <div class="skill-category" id="skill-backend">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">⚙️</span>
+            <h3>Back-End</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="intermediate">Python</span>
+          </div>
+        </div>
+
+        <div class="skill-category" id="skill-db">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🗄️</span>
+            <h3>Database</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="intermediate">MySQL</span>
+            <span class="skill-tag" data-level="intermediate">DBMS</span>
+          </div>
+        </div>
+
+        <div class="skill-category" id="skill-dsa">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🧮</span>
+            <h3>DSA</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="intermediate">Data Structures</span>
+            <span class="skill-tag" data-level="intermediate">Algorithms</span>
+            <span class="skill-tag" data-level="beginner">Problem Solving</span>
+          </div>
+        </div>
+
+        <div class="skill-category" id="skill-tools">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🛠️</span>
+            <h3>Tools</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="intermediate">GitHub</span>
+            <span class="skill-tag" data-level="advanced">VS Code</span>
+            <span class="skill-tag" data-level="intermediate">Canva</span>
+          </div>
+        </div>
+
+        <div class="skill-category skill-category--wide" id="skill-ai">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🤖</span>
+            <h3>AI Tools</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="advanced">ChatGPT</span>
+            <span class="skill-tag" data-level="advanced">Gemini</span>
+            <span class="skill-tag" data-level="intermediate">GitHub Copilot</span>
+          </div>
+        </div>
+
+      </div>
+      <div class="skill-legend">
+        <span class="legend-item"><span class="legend-dot beginner"></span>Beginner</span>
+        <span class="legend-item"><span class="legend-dot intermediate"></span>Intermediate</span>
+        <span class="legend-item"><span class="legend-dot advanced"></span>Advanced</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I've Built</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="projects-grid projects-grid--single">
+
+        <div class="project-card project-card--featured" id="project-ai-dashboard">
+          <div class="project-number">01</div>
+          <div class="project-content">
+            <div class="project-tags-top">
+              <span class="project-type">AI · Productivity</span>
+            </div>
+            <h3 class="project-title">AI Dashboard Productivity</h3>
+            <p class="project-desc">
+              A smart, all-in-one AI-powered productivity dashboard that integrates real-time
+              insights, task management, and intelligent automation. Built with Python and
+              JavaScript, it leverages AI APIs (ChatGPT, Gemini) to summarize data, suggest
+              priorities, and visualize productivity metrics through interactive charts —
+              helping users work smarter every single day.
+            </p>
+            <div class="project-highlights">
+              <div class="highlight-item">
+                <span class="highlight-icon">🤖</span>
+                <span>AI-Powered Insights</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-icon">📊</span>
+                <span>Live Data Visualizations</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-icon">⚡</span>
+                <span>Task Automation</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-icon">🌐</span>
+                <span>Responsive Web App</span>
+              </div>
+            </div>
+            <div class="project-tech">
+              <span>Python</span><span>JavaScript</span><span>ChatGPT API</span><span>Gemini API</span><span>HTML/CSS</span><span>MySQL</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link-btn" id="project-ai-dashboard-demo">Live Demo ↗</a>
+              <a href="#" class="project-link-btn project-link-ghost" id="project-ai-dashboard-code">GitHub ↗</a>
+            </div>
+          </div>
+          <div class="project-glow"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CERTIFICATES SECTION ===== -->
+  <section id="certificates" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Verified Learning</span>
+        <h2 class="section-title">Certificates &amp; <span class="gradient-text">Courses</span></h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="certs-grid">
+
+        <div class="cert-card" id="cert-python">
+          <div class="cert-ribbon">✓ Verified</div>
+          <div class="cert-icon">🐍</div>
+          <div class="cert-body">
+            <h4>Python for Data Science</h4>
+            <p class="cert-issuer">Coursera / IBM</p>
+            <p class="cert-desc">Fundamentals of Python programming applied to data science — NumPy, Pandas, data visualization, and basic ML concepts.</p>
+          </div>
+          <div class="cert-footer">
+            <span class="cert-year">2024</span>
+            <a href="#" class="cert-view" id="cert-python-link">View ↗</a>
+          </div>
+        </div>
+
+        <div class="cert-card" id="cert-dsa">
+          <div class="cert-ribbon">✓ Verified</div>
+          <div class="cert-icon">🧮</div>
+          <div class="cert-body">
+            <h4>Data Structures &amp; Algorithms</h4>
+            <p class="cert-issuer">NPTEL / Coursera</p>
+            <p class="cert-desc">Comprehensive coverage of arrays, linked lists, trees, graphs, sorting, and algorithmic problem-solving techniques.</p>
+          </div>
+          <div class="cert-footer">
+            <span class="cert-year">2024</span>
+            <a href="#" class="cert-view" id="cert-dsa-link">View ↗</a>
+          </div>
+        </div>
+
+        <div class="cert-card" id="cert-ml">
+          <div class="cert-ribbon">✓ Verified</div>
+          <div class="cert-icon">🤖</div>
+          <div class="cert-body">
+            <h4>Machine Learning Foundations</h4>
+            <p class="cert-issuer">Google / Kaggle</p>
+            <p class="cert-desc">Introduction to supervised and unsupervised learning, regression, classification, clustering, and model evaluation.</p>
+          </div>
+          <div class="cert-footer">
+            <span class="cert-year">2025</span>
+            <a href="#" class="cert-view" id="cert-ml-link">View ↗</a>
+          </div>
+        </div>
+
+        <div class="cert-card" id="cert-sql">
+          <div class="cert-ribbon">✓ Verified</div>
+          <div class="cert-icon">🗄️</div>
+          <div class="cert-body">
+            <h4>SQL &amp; Database Management</h4>
+            <p class="cert-issuer">HackerRank / W3Schools</p>
+            <p class="cert-desc">Mastering SQL queries, joins, indexes, transactions, normalization, and database design for real-world applications.</p>
+          </div>
+          <div class="cert-footer">
+            <span class="cert-year">2025</span>
+            <a href="#" class="cert-view" id="cert-sql-link">View ↗</a>
+          </div>
+        </div>
+
+        <div class="cert-card" id="cert-webdev">
+          <div class="cert-ribbon">✓ Verified</div>
+          <div class="cert-icon">🌐</div>
+          <div class="cert-body">
+            <h4>Web Development Essentials</h4>
+            <p class="cert-issuer">freeCodeCamp</p>
+            <p class="cert-desc">HTML5, CSS3, JavaScript fundamentals, responsive design, and building complete web applications from scratch.</p>
+          </div>
+          <div class="cert-footer">
+            <span class="cert-year">2025</span>
+            <a href="#" class="cert-view" id="cert-webdev-link">View ↗</a>
+          </div>
+        </div>
+        <div class="cert-card" id="cert-cpp-bootcamp">
+          <div class="cert-ribbon">✓ Verified</div>
+          <div class="cert-icon">⚡</div>
+          <div class="cert-body">
+            <h4>C++ Bootcamp</h4>
+            <p class="cert-issuer">Bootcamp / Online</p>
+            <p class="cert-desc">Intensive C++ programming bootcamp covering OOP, memory management, STL, pointers, and advanced C++ features for competitive programming.</p>
+          </div>
+          <div class="cert-footer">
+            <span class="cert-year">2025</span>
+            <a href="#" class="cert-view" id="cert-cpp-link">View ↗</a>
+          </div>
+        </div>
+
+        <div class="cert-card" id="cert-python-bootcamp">
+          <div class="cert-ribbon">✓ Verified</div>
+          <div class="cert-icon">🐍</div>
+          <div class="cert-body">
+            <h4>Python Bootcamp</h4>
+            <p class="cert-issuer">Bootcamp / Online</p>
+            <p class="cert-desc">Comprehensive Python bootcamp from beginner to advanced — scripting, automation, OOP, file handling, APIs, and data science libraries.</p>
+          </div>
+          <div class="cert-footer">
+            <span class="cert-year">2025</span>
+            <a href="#" class="cert-view" id="cert-python-bootcamp-link">View ↗</a>
+          </div>
+        </div>
+
+        <div class="cert-card" id="cert-aws">
+          <div class="cert-ribbon">✓ Verified</div>
+          <div class="cert-icon">☁️</div>
+          <div class="cert-body">
+            <h4>AWS Training Workshop</h4>
+            <p class="cert-issuer">Amazon Web Services</p>
+            <p class="cert-desc">Hands-on AWS workshop covering cloud fundamentals, EC2, S3, Lambda, IAM, and core cloud architecture for modern deployments.</p>
+          </div>
+          <div class="cert-footer">
+            <span class="cert-year">2025</span>
+            <a href="#" class="cert-view" id="cert-aws-link">View ↗</a>
+          </div>
+        </div>
+
+        <div class="cert-card" id="cert-bigshift">
+          <div class="cert-ribbon cert-ribbon--event">🏅 Event</div>
+          <div class="cert-icon">🚀</div>
+          <div class="cert-body">
+            <h4>The Big Shift 1.0</h4>
+            <p class="cert-issuer">Tech Event / Conference</p>
+            <p class="cert-desc">Premier tech event exploring industry transformations, innovation trends, and career opportunities across the evolving technology ecosystem.</p>
+          </div>
+          <div class="cert-footer">
+            <span class="cert-year">2025</span>
+            <a href="#" class="cert-view" id="cert-bigshift-link">View ↗</a>
+          </div>
+        </div>
+
+        <div class="cert-card" id="cert-algochase">
+          <div class="cert-ribbon cert-ribbon--event">🏅 Event</div>
+          <div class="cert-icon">🧩</div>
+          <div class="cert-body">
+            <h4>Algo-Chase</h4>
+            <p class="cert-issuer">Competitive Programming Event</p>
+            <p class="cert-desc">Competitive algorithmic challenge testing problem-solving speed across data structures, algorithms, and logical reasoning under timed pressure.</p>
+          </div>
+          <div class="cert-footer">
+            <span class="cert-year">2025</span>
+            <a href="#" class="cert-view" id="cert-algochase-link">View ↗</a>
+          </div>
+        </div>
+
+        <div class="cert-card" id="cert-deloitte">
+          <div class="cert-ribbon">✓ Verified</div>
+          <div class="cert-icon">📈</div>
+          <div class="cert-body">
+            <h4>Data Analytics Job Simulation</h4>
+            <p class="cert-issuer">Deloitte (Forage)</p>
+            <p class="cert-desc">Real-world analytics simulation by Deloitte — analyzing business data, building dashboards, presenting insights, and solving client-facing analytics problems.</p>
+          </div>
+          <div class="cert-footer">
+            <span class="cert-year">2025</span>
+            <a href="#" class="cert-view" id="cert-deloitte-link">View ↗</a>
+          </div>
+        </div>
+
+        <div class="cert-card" id="cert-tcsnqt">
+          <div class="cert-ribbon">✓ Verified</div>
+          <div class="cert-icon">💻</div>
+          <div class="cert-body">
+            <h4>4-Week Course on TCS NQT</h4>
+            <p class="cert-issuer">GeeksforGeeks</p>
+            <p class="cert-desc">Structured 4-week TCS NQT preparation covering aptitude, logical reasoning, coding challenges, and verbal ability across all exam modules.</p>
+          </div>
+          <div class="cert-footer">
+            <span class="cert-year">2025</span>
+            <a href="#" class="cert-view" id="cert-tcsnqt-link">View ↗</a>
+          </div>
+        </div>
+
+        <div class="cert-card" id="cert-unstop-quiz">
+          <div class="cert-ribbon cert-ribbon--event">🏅 Event</div>
+          <div class="cert-icon">🤖</div>
+          <div class="cert-body">
+            <h4>Coding Quiz — ToughUE AI</h4>
+            <p class="cert-issuer">Unstop</p>
+            <p class="cert-desc">Competitive coding quiz organised by ToughUE AI on Unstop — testing programming fundamentals, problem-solving, and AI knowledge under timed conditions.</p>
+          </div>
+          <div class="cert-footer">
+            <span class="cert-year">2025</span>
+            <a href="#" class="cert-view" id="cert-unstop-link">View ↗</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ACHIEVEMENTS SECTION ===== -->
+  <section id="achievements" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Milestones</span>
+        <h2 class="section-title">Achievements &amp; <span class="gradient-text">Recognition</span></h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="achievements-grid">
+
+        <div class="achievement-card" id="achv-projects">
+          <div class="achv-icon-wrap">
+            <span class="achv-icon">💻</span>
+          </div>
+          <div class="achv-content">
+            <h4>Self-Learning Projects</h4>
+            <p>Completed multiple self-learning projects in AI, Web Development, and Programming.</p>
+          </div>
+        </div>
+
+        <div class="achievement-card" id="achv-dsa">
+          <div class="achv-icon-wrap">
+            <span class="achv-icon">🧮</span>
+          </div>
+          <div class="achv-content">
+            <h4>DSA Skill Development</h4>
+            <p>Consistently improving Data Structures &amp; Algorithms skills.</p>
+          </div>
+        </div>
+
+        <div class="achievement-card" id="achv-cgpa">
+          <div class="achv-icon-wrap">
+            <span class="achv-icon">🎓</span>
+          </div>
+          <div class="achv-content">
+            <h4>Academic Excellence</h4>
+            <p>Maintained a strong CGPA of <strong>7.2</strong> while simultaneously pursuing self-learning in Data Science and web development.</p>
+          </div>
+        </div>
+
+        <div class="achievement-card" id="achv-community">
+          <div class="achv-icon-wrap">
+            <span class="achv-icon">🌟</span>
+          </div>
+          <div class="achv-content">
+            <h4>Community Contributor</h4>
+            <p>Actively contributed to coding communities, shared learning resources, and mentored peers on programming concepts and data science topics.</p>
+          </div>
+        </div>
+
+        <div class="achievement-card" id="achv-opensource">
+          <div class="achv-icon-wrap">
+            <span class="achv-icon">💻</span>
+          </div>
+          <div class="achv-content">
+            <h4>Open Source Enthusiast</h4>
+            <p>Maintained GitHub repositories with consistent commits, demonstrating project documentation skills and version control best practices.</p>
+          </div>
+        </div>
+
+        <div class="achievement-card" id="achv-selftaught">
+          <div class="achv-icon-wrap">
+            <span class="achv-icon">📚</span>
+          </div>
+          <div class="achv-content">
+            <h4>Self-Taught Data Science</h4>
+            <p>Independently learned Python for data analysis, machine learning fundamentals, and AI tool integrations outside formal curriculum.</p>
+          </div>
+        </div>
+
+        <div class="achievement-card" id="achv-exploration">
+          <div class="achv-icon-wrap">
+            <span class="achv-icon">🔍</span>
+          </div>
+          <div class="achv-content">
+            <h4>Tech Exploration</h4>
+            <p>Exploring Data Science and AI technologies through hands-on projects.</p>
+          </div>
+        </div>
+
+        <div class="achievement-card" id="achv-internships">
+          <div class="achv-icon-wrap">
+            <span class="achv-icon">💼</span>
+          </div>
+          <div class="achv-content">
+            <h4>Internship Offers</h4>
+            <p>Selected for internship opportunities from two companies (Offer Letters).</p>
+          </div>
+        </div>
+
+        <div class="achievement-card" id="achv-clubs">
+          <div class="achv-icon-wrap">
+            <span class="achv-icon">🤝</span>
+          </div>
+          <div class="achv-content">
+            <h4>Club Member</h4>
+            <p>Member of coding clubs and Joint Secretary of Social Works Club in college, participating in collaborative events and technical initiatives.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LANGUAGES SECTION ===== -->
+  <section id="languages-section" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Communication</span>
+        <h2 class="section-title">Languages <span class="gradient-text">Known</span></h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="languages-grid">
+        <div class="lang-card" id="lang-english">
+          <div class="lang-flag">🇬🇧</div>
+          <h4>English</h4>
+          <p class="lang-level">Professional Proficiency</p>
+          <div class="lang-bar-wrap">
+            <div class="lang-bar" style="--bar-width: 85%;"></div>
+          </div>
+        </div>
+        <div class="lang-card" id="lang-hindi">
+          <div class="lang-flag">🇮🇳</div>
+          <h4>Hindi</h4>
+          <p class="lang-level">Native / Fluent</p>
+          <div class="lang-bar-wrap">
+            <div class="lang-bar" style="--bar-width: 100%;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Let's Connect</span>
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">Open to internships, collaborations, and exciting projects. Feel free to reach out!</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-card" id="contact-email-card">
+            <span class="contact-icon">✉️</span>
+            <div>
+              <h5>Email Me</h5>
+              <a href="mailto:rahul.sharma15855@gmail.com">rahul.sharma15855@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-card" id="contact-phone-card">
+            <span class="contact-icon">📞</span>
+            <div>
+              <h5>Call Me</h5>
+              <a href="#">+91 76680XXXXX</a>
+            </div>
+          </div>
+          <div class="contact-card" id="contact-location-card">
+            <span class="contact-icon">📍</span>
+            <div>
+              <h5>Location</h5>
+              <p>Greater Noida, Uttar Pradesh, India</p>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <div class="form-group">
+            <label for="form-name">Your Name</label>
+            <input type="text" id="form-name" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="form-email">Your Email</label>
+            <input type="email" id="form-email" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="form-subject">Subject</label>
+            <input type="text" id="form-subject" placeholder="Internship Opportunity" />
+          </div>
+          <div class="form-group">
+            <label for="form-message">Message</label>
+            <textarea id="form-message" rows="5" placeholder="Hi Rahul, I'd like to..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="form-submit-btn">Send Message 🚀</button>
+          <p class="form-note" id="form-feedback"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-content">
+        <a href="#hero" class="footer-logo">
+          <span class="logo-bracket">&lt;</span>RKS<span class="logo-bracket">/&gt;</span>
+        </a>
+        <p class="footer-copy">Designed &amp; Built by <span class="gradient-text">Rahul Kumar Sharma</span></p>
+        <p class="footer-sub">B.Tech CSE • Jaypee University Anoopshahr • 2024–2028</p>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Rahul Kumar Sharma. All rights reserved.</span>
+        <a href="#hero" class="back-to-top" id="back-to-top-btn">↑ Back to Top</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
